@@ -15,4 +15,5 @@ Route::apiResource('sprint-proyecto', 'App\Http\Controllers\SprintProyectoContro
 Route::apiResource('equipo-usuario', 'App\Http\Controllers\EquipoUsuarioController');
 Route::apiResource('sprint-tarea', 'App\Http\Controllers\SprintTareaController');
 Route::apiResource('sprint-tarea-usuario', 'App\Http\Controllers\SprintTareaUsuarioController');
+Route::apiResource('sprints-has-tareas-tickets-has-usuarios', 'App\Http\Controllers\SprintTareaUsuarioController');
 Route::apiResource('sprints', 'App\Http\Controllers\SprintController');
